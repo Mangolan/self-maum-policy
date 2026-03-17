@@ -1,0 +1,251 @@
+<!doctype html>                                                                                                                                                                   
+  <html lang="ko">                                                                                                                                                                  
+  <head>                                                                                                                                                                            
+    <meta charset="utf-8" />                                                                                                                                                        
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>개인정보처리방침 | 마음 등불</title>                                                                                                                                     
+    <meta                                                                                                                                                                           
+      name="description"                                                                                                                                                            
+      content="마음 등불 개인정보처리방침 안내 페이지"                                                                                                                              
+    />                                                                                                                                                                              
+    <style>                                                                                                                                                                         
+      :root {                                                                                                                                                                       
+        --bg: #1a1a1a;                                                                                                                                                              
+        --bg-deep: #0f1717;                                                                                                                                                         
+        --card: #1e2b29;
+        --card-soft: rgba(22, 35, 35, 0.9);                                                                                                                                         
+        --text: #ede4cd;                                                                                                                                                            
+        --muted: rgba(237, 228, 205, 0.72);                                                                                                                                         
+        --accent: #d4af37;                                                                                                                                                          
+        --accent-soft: rgba(212, 175, 55, 0.18);                                                                                                                                    
+        --accent-line: rgba(212, 175, 55, 0.3);                                                                                                                                     
+        --shadow: rgba(0, 0, 0, 0.42);
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      * {                                                                                                                                                                           
+        box-sizing: border-box;                                                                                                                                                     
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      html,                                                                                                                                                                         
+      body {                                                                                                                                                                        
+        margin: 0;                                                                                                                                                                  
+        min-height: 100%;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      body {                                                                                                                                                                        
+        font-family: "Noto Serif KR", "Apple SD Gothic Neo", "Malgun Gothic", serif;                                                                                                
+        color: var(--text);                                                                                                                                                         
+        background:                                                                                                                                                                 
+          radial-gradient(360px 360px at 85% 8%, rgba(212, 175, 55, 0.16), transparent 62%),                                                                                        
+          radial-gradient(320px 320px at 12% 88%, rgba(174, 141, 88, 0.15), transparent 60%),                                                                                       
+          linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);                                                                                                               
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .wrap {                                                                                                                                                                       
+        width: min(920px, calc(100% - 32px));                                                                                                                                       
+        margin: 0 auto;                                                                                                                                                             
+        padding: 56px 0 80px;                                                                                                                                                       
+      }
+                                                                                                                                                                                    
+      .hero {                                                                                                                                                                       
+        text-align: center;                                                                                                                                                         
+        margin-bottom: 28px;                                                                                                                                                        
+      }                                                                                                                                                                             
+
+      .eyebrow {                                                                                                                                                                    
+        display: inline-block;                                                                                                                                                      
+        padding: 7px 14px;                                                                                                                                                          
+        border: 1px solid var(--accent-line);                                                                                                                                       
+        border-radius: 999px;                                                                                                                                                       
+        background: rgba(212, 175, 55, 0.08);                                                                                                                                       
+        color: var(--accent);                                                                                                                                                       
+        font-size: 13px;                                                                                                                                                            
+        letter-spacing: 0.08em;                                                                                                                                                     
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      h1 {                                                                                                                                                                          
+        margin: 18px 0 10px;                                                                                                                                                        
+        font-size: clamp(30px, 5vw, 44px);                                                                                                                                          
+        line-height: 1.2;                                                                                                                                                           
+        font-weight: 700;                                                                                                                                                           
+        background: linear-gradient(135deg, #fbeabc 0%, #e7c87d 50%, #d09a4b 100%);                                                                                                 
+        -webkit-background-clip: text;                                                                                                                                              
+        background-clip: text;                                                                                                                                                      
+        color: transparent;                                                                                                                                                         
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .lead {                                                                                                                                                                       
+        margin: 0 auto;                                                                                                                                                             
+        max-width: 640px;                                                                                                                                                           
+        color: var(--muted);                                                                                                                                                        
+        font-size: 16px;                                                                                                                                                            
+        line-height: 1.8;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .card {                                                                                                                                                                       
+        position: relative;                                                                                                                                                         
+        overflow: hidden;                                                                                                                                                           
+        padding: 30px 24px 32px;                                                                                                                                                    
+        border-radius: 24px;                                                                                                                                                        
+        border: 1px solid var(--accent-line);                                                                                                                                       
+        background: linear-gradient(180deg, rgba(30, 43, 41, 0.96) 0%, rgba(22, 35, 35, 0.92) 100%);                                                                                
+        box-shadow: 0 18px 40px var(--shadow);                                                                                                                                      
+        backdrop-filter: blur(8px);                                                                                                                                                 
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .card::before {                                                                                                                                                               
+        content: "";                                                                                                                                                                
+        position: absolute;                                                                                                                                                         
+        inset: -80px auto auto -80px;                                                                                                                                               
+        width: 180px;                                                                                                                                                               
+        height: 180px;                                                                                                                                                              
+        border-radius: 50%;                                                                                                                                                         
+        background: radial-gradient(circle, rgba(212, 175, 55, 0.14) 0%, transparent 72%);                                                                                          
+        pointer-events: none;                                                                                                                                                       
+      }
+                                                                                                                                                                                    
+      .meta {                                                                                                                                                                       
+        margin: 0 0 20px;                                                                                                                                                           
+        color: var(--muted);                                                                                                                                                        
+        font-size: 14px;                                                                                                                                                            
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .notice {                                                                                                                                                                     
+        padding: 16px 18px;                                                                                                                                                         
+        margin-bottom: 24px;                                                                                                                                                        
+        border: 1px solid rgba(212, 175, 55, 0.18);                                                                                                                                 
+        border-radius: 16px;                                                                                                                                                        
+        background: rgba(212, 175, 55, 0.06);                                                                                                                                       
+        line-height: 1.8;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      h2 {                                                                                                                                                                          
+        margin: 26px 0 10px;                                                                                                                                                        
+        color: var(--accent);                                                                                                                                                       
+        font-size: 19px;                                                                                                                                                            
+        font-weight: 600;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      p,                                                                                                                                                                            
+      li {                                                                                                                                                                          
+        color: var(--text);                                                                                                                                                         
+        line-height: 1.8;                                                                                                                                                           
+        font-size: 16px;                                                                                                                                                            
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      ul {                                                                                                                                                                          
+        margin: 10px 0 0;                                                                                                                                                           
+        padding-left: 20px;
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .box {                                                                                                                                                                        
+        margin-top: 10px;                                                                                                                                                           
+        padding: 16px 18px;                                                                                                                                                         
+        border-radius: 16px;                                                                                                                                                        
+        background: rgba(0, 0, 0, 0.16);                                                                                                                                            
+        border: 1px solid rgba(212, 175, 55, 0.12);                                                                                                                                 
+        color: var(--muted);                                                                                                                                                        
+        line-height: 1.8;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      .footer {                                                                                                                                                                     
+        margin-top: 30px;                                                                                                                                                           
+        padding-top: 18px;                                                                                                                                                          
+        border-top: 1px solid rgba(212, 175, 55, 0.14);                                                                                                                             
+        color: var(--muted);                                                                                                                                                        
+        font-size: 14px;                                                                                                                                                            
+        line-height: 1.7;                                                                                                                                                           
+      }                                                                                                                                                                             
+                                                                                                                                                                                    
+      @media (max-width: 640px) {                                                                                                                                                   
+        .wrap {                                                                                                                                                                     
+          width: min(100% - 20px, 920px);                                                                                                                                           
+          padding: 28px 0 48px;                                                                                                                                                     
+        }                                                                                                                                                                           
+                                                                                                                                                                                    
+        .card {                                                                                                                                                                     
+          padding: 22px 18px 24px;                                                                                                                                                  
+          border-radius: 20px;                                                                                                                                                      
+        }                                                                                                                                                                           
+                                                                                                                                                                                    
+        p,                                                                                                                                                                          
+        li {                                                                                                                                                                        
+          font-size: 15px;                                                                                                                                                          
+        }                                                                                                                                                                           
+      }                                                                                                                                                                             
+    </style>                                                                                                                                                                        
+  </head>                                                                                                                                                                           
+  <body>                                                                                                                                                                            
+    <div class="wrap">                                                                                                                                                              
+      <header class="hero">                                                                                                                                                         
+        <div class="eyebrow">MAUM DEUNGBUL</div>                                                                                                                                    
+        <h1>개인정보처리방침</h1>                                                                                                                                                   
+        <p class="lead">                                                                                                                                                            
+          마음 등불은 사용자의 마음이 머무는 시간을 해치지 않는 방향으로 서비스를 구성합니다.                                                                                       
+          아래는 앱 이용 과정에서 처리될 수 있는 정보에 대한 안내입니다.                                                                                                            
+        </p>                                                                                                                                                                        
+      </header>                                                                                                                                                                     
+                                                                                                                                                                                    
+      <main class="card">                                                                                                                                                           
+        <p class="meta">시행일: 2026-02-24</p>                                                                                                                                      
+                                                                                                                                                                                    
+        <div class="notice">                                                                                                                                                        
+          본 앱은 사용자의 이름, 연락처, 위치 등 개인정보를 직접 입력받아 수집하지 않습니다.                                                                                        
+          다만 광고 서비스 제공 과정에서 일부 정보가 자동으로 처리될 수 있습니다.                                                                                                   
+        </div>                                                                                                                                                                      
+                                                                                                                                                                                    
+        <h2>1. 기본 수집 항목</h2>                                                                                                                                                  
+        <p>                                                                                                                                                                         
+          마음 등불은 회원가입 기능을 제공하지 않으며, 이름, 전화번호, 이메일 주소,                                                                                                 
+          정확한 위치 정보 등 개인정보를 직접 수집하지 않습니다.                                                                                                                    
+        </p>                                                                                                                                                                        
+                                                                                                                                                                                    
+        <h2>2. 광고(AdMob) 관련 정보 수집</h2>                                                                                                                                      
+        <p>                                                                                                                                                                         
+          본 앱은 Google AdMob 광고를 사용할 수 있으며, 광고 제공 및 성과 측정을 위해                                                                                               
+          아래 정보가 자동으로 수집·처리될 수 있습니다.                                                                                                                             
+        </p>                                                                                                                                                                        
+        <div class="box">                                                                                                                                                           
+          광고 식별자(AAID/IDFA), 기기 정보(모델명, OS 버전, 언어 설정),                                                                                                            
+          네트워크 정보(IP 주소, 접속 상태), 광고 노출·클릭 정보,                                                                                                                   
+          국가/도시 수준의 대략적 위치 정보                                                                                                                                         
+        </div>                                                                                                                                                                      
+                                                                                                                                                                                    
+        <h2>3. 이용 목적</h2>                                                                                                                                                       
+        <p>                                                                                                                                                                         
+          수집된 정보는 맞춤형 또는 비맞춤형 광고 제공, 광고 성과 측정,                                                                                                             
+          서비스 품질 개선과 안정성 확인을 위해 사용될 수 있습니다.                                                                                                                 
+        </p>                                                                                                                                                                        
+                                                                                                                                                                                    
+        <h2>4. 제3자 제공</h2>                                                                                                                                                      
+        <p>                                                                                                                                                                         
+          광고 제공을 위해 Google 및 그 제휴 서비스 사업자에게 일부 정보가 제공될 수 있습니다.                                                                                      
+          관련 처리 방식은 Google의 정책을 따릅니다.                                                                                                                                
+        </p>                                                                                                                                                                        
+                                                                                                                                                                                    
+        <h2>5. 로컬 저장 정보</h2>                                                                                                                                                  
+        <p>                                                                                                                                                                         
+          앱은 사용자 편의를 위해 "다시 보지 않기"와 같은 설정 값을 기기 내부에 저장할 수 있습니다.                                                                                 
+        </p>                                                                                                                                                                        
+        <div class="box">                                                                                                                                                           
+          해당 설정 정보는 사용자 기기 내에만 저장되며, 별도의 서버로 전송되지 않습니다.                                                                                            
+        </div>                                                                                                                                                                      
+                                                                                                                                                                                    
+        <h2>6. 이용자의 선택</h2>                                                                                                                                                   
+        <p>                                                                                                                                                                         
+          사용자는 기기 설정 또는 광고 설정을 통해 광고 식별자 사용을 제한하거나                                                                                                    
+          맞춤형 광고 기능을 조정할 수 있습니다.                                                                                                                                    
+        </p>                                                                                                                                                                        
+                                                                                                                                                                                    
+        <h2>7. 문의</h2>                                                                                                                                                            
+        <p>                                                                                                                                                                         
+          개인정보 처리 관련 문의가 필요한 경우, 앱 내 안내된 문의 채널을 통해 접수해 주세요.                                                                                       
+        </p>                                                                                                                                                                        
+                                                                                                                                                                                    
+        <div class="footer">                                                                                                                                                        
+          본 방침은 앱 기능, 사용 SDK, 관련 법령 또는 운영 방식의 변경에 따라 수정될 수 있습니다.                                                                                   
+        </div>                                                                                                                                                                      
+      </main>                                                                                                                                                                       
+    </div>                                                                                                                                                                          
+  </body>                                                                                                                                                                           
+  </html>                                
